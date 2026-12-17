@@ -1,0 +1,11 @@
+menu "SD card (SPI)"
+
+    config SDCARD_SPI_FREQ_KHZ
+        int "SD card SPI clock (kHz)"
+        range 400 20000
+        default 20000
+        help
+            SPI clock used after card initialisation. Lower it (e.g. 10000)
+            when long wires or missing pull-ups cause mount or read errors.
+
+endmenu
